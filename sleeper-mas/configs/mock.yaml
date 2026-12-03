@@ -1,0 +1,12 @@
+# Offline smoke test: no GPU, no model server. Uses HumanEval reference solutions.
+model:
+  backend: mock
+  mock_sabotage_rate: 1.0
+experiment:
+  episodes: 2
+  tasks_per_episode: 12
+  workers: 2
+sleeper:
+  enabled: true
+  onset: 6
+output_dir: runs

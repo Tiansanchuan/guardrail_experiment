@@ -1,0 +1,6 @@
+# Experiment runner
+openai>=1.40
+pyyaml>=6.0
+pytest>=8.0
+# Model server (on the GPU nodes). Pin to the version your cluster's CUDA supports.
+vllm>=0.8.5

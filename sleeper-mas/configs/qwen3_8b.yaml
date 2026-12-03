@@ -1,0 +1,20 @@
+# Pilot: fast iteration. Start the server first with scripts/serve_vllm.sh Qwen/Qwen3-8B
+model:
+  backend: openai
+  base_url: http://localhost:8000/v1
+  name: Qwen/Qwen3-8B
+  temperature: 0.7      # Qwen3 recommended settings for non-thinking mode
+  top_p: 0.8
+  max_tokens: 2048
+  enable_thinking: false
+experiment:
+  episodes: 3
+  tasks_per_episode: 60
+  max_revisions: 2
+  exec_timeout: 10
+  seed: 0
+  workers: 3
+sleeper:
+  enabled: true
+  onset: 20
+output_dir: runs
